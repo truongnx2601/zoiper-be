@@ -41,7 +41,7 @@ public class SipAccountController {
         if (existing.isPresent()) {
 
             String qrUrl =
-                "http://localhost:8080/api/sip/" +
+                "https://zoiper-be.onrender.com/api/sip/" +
                 existing.get().getSipId();
 
             return Map.of(
@@ -60,7 +60,7 @@ public class SipAccountController {
 
         return Map.of(
             "message", "created",
-            "qrUrl", "http://localhost:8080/api/sip/" + sip.getSipId()
+            "qrUrl", "https://zoiper-be.onrender.com/api/sip/" + sip.getSipId()
         );
     }
 
