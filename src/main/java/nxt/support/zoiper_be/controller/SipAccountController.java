@@ -41,8 +41,7 @@ public class SipAccountController {
         if (existing.isPresent()) {
 
             String qrUrl =
-                "https://zoiper-be.onrender.com/api/sip/" +
-                existing.get().getSipId();
+                "https://zoiper-be.onrender.com/api/sip/" + req.getSipId();
 
             return Map.of(
                 "message", "already_exists",
